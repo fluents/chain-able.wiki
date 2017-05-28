@@ -1,3 +1,6 @@
+[getter]: https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/get
+[setter]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/set
+
 ### ☮️ compatible
 [getter][getter] [setter][setter]
 
