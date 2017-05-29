@@ -1,3 +1,11 @@
+# ❄️ `immutable` [🎼 ](https://github.com/fluents/chain-able/wiki/compose)
+
+this is not included by .default composed export
+
+[immutablejs]: https://facebook.github.io/immutable-js/
+
+compose a chain to use the [immutablejs] library and use a second (immutable) store so immutable values don't have to be dealt with directly unless wanted, only used for reference and equality checks
+
 <!--
 # agnostic
 immutable
