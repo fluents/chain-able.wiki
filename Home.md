@@ -49,6 +49,7 @@
 [extendGetSet]: https://github.com/fluents/chain-able/wiki/define#extendGetSet
 [defineGetSet]: https://github.com/fluents/chain-able/wiki/define#defineGetSet
 
+[api]: https://github.com/fluents/chain-able/wiki/api
 
 > interfaces that describe their intentions
 
@@ -104,7 +105,7 @@ writing an api using chain-able means writing **1** fluent api, but getting **3*
   - lib is 7.5kb _(gzip)_
   - [_300 byte_ minimal version available as snippet][snippet]
 - [▶️◀️ easy deep merging](#-chainable)
-- 🌐 api
+- [🌐 api][api]
   - [🍭 iteratable][iteratable]
   - [🗣 expressive](#-expressive)
   - [💆 seamless native integration][primatives]
@@ -128,12 +129,10 @@ writing an api using chain-able means writing **1** fluent api, but getting **3*
   - [define][define]
     - [extendGetSet][extendGetSet]
     - [defineGetSet][defineGetSet]
-- 💪 powerful
-  - [🏭 nestable factories][parent]
+- [🏭 nestable factories][parent]
 
 
 # 🔗 links & more
-- many thanks to [Eli Perelman](https://github.com/eliperelman) 
+- many thanks to [Eli Perelman](https://github.com/eliperelman)
 - based on [webpack-chain](https://github.com/mozilla-rpweb/webpack-chain), but not webpack-specific.
 - [Martin Fowler on FluentInterface](https://www.martinfowler.com/bliki/FluentInterface.html)
-
