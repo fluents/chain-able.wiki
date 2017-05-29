@@ -1,6 +1,11 @@
-<!-- ## 🤖 transformable -->
-# 🤖 
-### tap
+# 🤖 `transform` [🎼 ](https://github.com/fluents/chain-able/wiki/compose)
+
+- [tap](#-tap)
+- [remap](#-remap)
+- [traverse](#-traverse)
+
+### 👆 tap
+
 ```js
 new Chain()
   .set('eh', 'eh')
@@ -9,6 +14,7 @@ new Chain()
 ```
 
 ### 🗺 remap
+
 ```js
 const chain = new Chain()
   .remapKeys()
@@ -17,7 +23,8 @@ const chain = new Chain()
   .get('dat') === 1
 ```
 
-### traversable
+### 👣 traverse
+
 <!-- - src
 - test
 - example
