@@ -1,9 +1,11 @@
 # ⛓ chain-able
 
 [![NPM version][chain-able-npm-image]][chain-able-npm-url]
-[![MIT License][license-image]][license-url]
+[![docs](https://img.shields.io/badge/📖-docs-blue.svg)](https://github.com/fluents/chain-able/wiki)
 [![fliphub][gitter-badge]][gitter-url]
-[![flipfam][flipfam-image]][flipfam-url]
+[![BuildStatus](https://travis-ci.org/fluents/awesome-fluents.svg?branch=master)](https://travis-ci.org/fluents/awesome-fluents)
+[![gzip size](http://img.badgesize.io/https://unpkg.com/chain-able@2.0.0-beta.1?compression=gzip)](https://unpkg.com/chain-able@2.0.0-beta.1)
+[![fluent](https://img.shields.io/badge/⛓-fluent-9659F7.svg)](https://github.com/fluents/awesome-fluents)
 
 [chain-able-npm-image]: https://img.shields.io/npm/v/chain-able.svg
 [chain-able-npm-url]: https://npmjs.org/package/chain-able
@@ -102,7 +104,6 @@ writing an api using chain-able means:
 <!-- - 🙌 agnostic -->
 
 # 🎁 features
-- ⚡ performant & tiny @`7.5kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
 - [▶️◀️ easy deep merging](#-chainable)
 - [🌐 api][api]
   - [🍭 iteratable][iteratable]
@@ -130,9 +131,12 @@ writing an api using chain-able means:
     - [defineGetSet][defineGetSet]
   - [❄️ immutable][immutable]
 - [🏭 nestable factories][parent]
+- ⚡ performant & tiny `~7kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
 
 
-# 🔗 links & more
+### 🔗 links & more
+- [😎⛓ awesome fluents](https://github.com/fluents/awesome-fluents)
 - many thanks to [Eli Perelman](https://github.com/eliperelman)
 - based on [webpack-chain](https://github.com/mozilla-rpweb/webpack-chain), but not webpack-specific.
 - [Martin Fowler on FluentInterface](https://www.martinfowler.com/bliki/FluentInterface.html)
+- transpiled with [buble](https://gitlab.com/Rich-Harris/buble)
