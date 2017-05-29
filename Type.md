@@ -14,20 +14,22 @@
 - more -->
 
 <!-- #### shorthand -->
+### simple
 
 ```js
 const chain = new Chain()
   .typed('short')
   .type(val => typeof val === 'function')
-  
+
 chain.short(val => {})   // valid function
 chain.short(!!Boolean)   // boolean, not a function, throws
 ```
 
-<details>
+### advanced
+<!-- <details>
 <summary>
   <span><code>👀  <u><code>code</code>  <a href="#">🔗</a></u></code></span>
-</summary>
+</summary> -->
 
 ```js
 const chain = new Chain()
@@ -42,4 +44,4 @@ const chain = new Chain()
 chain.eh('valid string') // .onValid
 chain.eh(Number)         // invalid, triggers .onInvalid
 ```
-</details>
+<!-- </details> -->
