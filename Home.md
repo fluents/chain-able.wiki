@@ -101,9 +101,7 @@ writing an api using chain-able means writing **1** fluent api, but getting **3*
 <!-- - 🙌 agnostic -->
 
 # 🎁 features
-- ⚡ performant & tiny
-  - lib is 7.5kb _(gzip)_
-  - [_300 byte_ minimal version available as snippet][snippet]
+- ⚡ performant & tiny @`7.5kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
 - [▶️◀️ easy deep merging](#-chainable)
 - [🌐 api][api]
   - [🍭 iteratable][iteratable]
@@ -129,6 +127,7 @@ writing an api using chain-able means writing **1** fluent api, but getting **3*
   - [define][define]
     - [extendGetSet][extendGetSet]
     - [defineGetSet][defineGetSet]
+  - [❄️ immutable][immutable]
 - [🏭 nestable factories][parent]
 
 
