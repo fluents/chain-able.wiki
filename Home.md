@@ -45,6 +45,7 @@
 [primatives]: https://github.com/fluents/chain-able/wiki/primatives
 [snippet]: https://github.com/fluents/chain-able/wiki/snippet
 
+[define]: https://github.com/fluents/chain-able/wiki/define
 [extendGetSet]: https://github.com/fluents/chain-able/wiki/define#extendGetSet
 [defineGetSet]: https://github.com/fluents/chain-able/wiki/define#defineGetSet
 
@@ -132,6 +133,7 @@ writing an api using chain-able means writing **1** fluent api, but getting **3*
 
 
 # 🔗 links & more
+- many thanks to [Eli Perelman](https://github.com/eliperelman) 
 - based on [webpack-chain](https://github.com/mozilla-rpweb/webpack-chain), but not webpack-specific.
 - [Martin Fowler on FluentInterface](https://www.martinfowler.com/bliki/FluentInterface.html)
 
