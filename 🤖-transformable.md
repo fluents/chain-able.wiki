@@ -1,7 +1,7 @@
-## 🤖 transformable
+<!-- ## 🤖 transformable -->
 ### tap
 ```js
-new ChainedMap()
+new Chain()
   .set('eh', 'eh')
   .tap('eh', x => x + '!')
   .get('eh') === 'eh!'
@@ -9,7 +9,7 @@ new ChainedMap()
 
 ### 🗺 remap
 ```js
-const chain = new ChainedMap()
+const chain = new Chain()
   .remapKeys()
   .remapKey('dis', 'dat')      // dis -> dat
   .from({dis: 1, other: true})
@@ -24,10 +24,12 @@ const chain = new ChainedMap()
  -->
 
 
-<details>
+traverse any data type deeply, match values <code>&||</code> keys, optional callback <code>.onMatch</code>
+
+<!-- <details>
 <summary>
   <span><code>👀  <u>traverse any data type deeply, match values <code>&||</code> keys, optional callback <code>.onMatch</code>  <a href="#">🔗</a></u></code></span>
-</summary>
+</summary> -->
 
 <!-- TODO: gif input -->
 <!-- TODO: image output -->
@@ -68,4 +70,4 @@ cleaned === {
   },
 }
 ```
-</details>
+<!-- </details> -->
