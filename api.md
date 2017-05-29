@@ -1,7 +1,9 @@
 <!-- aka exports -->
-
+[map]: https://ponyfoo.com/articles/es6-maps-in-depth
+[set]: https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Set
 [compose]: https://github.com/fluents/chain-able/wiki/Compose
 
+# `chain-able` exports
 - [Chainable](#-chainable)
   - core interface
   - common symbol methods
