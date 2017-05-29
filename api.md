@@ -20,7 +20,7 @@
 
 ------
 <!-- link to properties in docs of mozilla and such for each map or copy their definitions -->
-⛓
+
 # common interface
 
 these core functions call `chain.store`, when updating the `store`, `this` is returned, otherwise the value is returned
