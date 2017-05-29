@@ -87,11 +87,12 @@ const chain = new Chainable()
 
 # 🏰 benefits
 
-writing an api using chain-able means writing **1** fluent api, but getting **3** apis as a result!
-
-- 🍉 persistable, rehydratable, & transferrable configurations
-- ⛓ fluent/chainable api
-- 🍦 vanilla object syntax
+writing an api using chain-able means:
+- write **1** api,
+- get **3** apis as a result!
+  - 🍉 persistable, rehydratable, & transferrable configurations
+  - ⛓ fluent/chainable api
+  - 🍦 vanilla object syntax
 
 <!-- - 🏗 customizable -->
 <!-- - ⚙ configurable -->
