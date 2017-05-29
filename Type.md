@@ -1,9 +1,6 @@
-# typed
-### simple
-
+<!--
 # type
 
-<!--
 ### methods:
 - validators
 - typed
@@ -16,11 +13,13 @@
 - example
 - more -->
 
-#### shorthand
+<!-- #### shorthand -->
 
 ```js
-const chain = new TypeChain()
-  .typed('short').type(val => typeof val === 'function')
+const chain = new Chain()
+  .typed('short')
+  .type(val => typeof val === 'function')
+  
 chain.short(val => {})   // valid function
 chain.short(!!Boolean)   // boolean, not a function, throws
 ```
@@ -31,7 +30,7 @@ chain.short(!!Boolean)   // boolean, not a function, throws
 </summary>
 
 ```js
-const chain = new TypeChain()
+const chain = new Chain()
   .typed()
     .validators({string: val => typeof val === 'string'})
     .type('string')
@@ -44,12 +43,3 @@ chain.eh('valid string') // .onValid
 chain.eh(Number)         // invalid, triggers .onInvalid
 ```
 </details>
-
-<!--
-# agnostic
-immutable
-- src
-- test
-- example
-- more
--->
