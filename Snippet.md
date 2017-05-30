@@ -24,8 +24,8 @@ class Chain {
       store.delete(key)
       return this
     }
-    this.when = (truthy, t = Function.prototype, f = Function.prototype) => {
-      condition ? t(this) : f(this)
+    this.when = (cond, t = Function.prototype, f = Function.prototype) => {
+      cond ? t(this) : f(this)
       return this
     }
     this.merge = obj => {
