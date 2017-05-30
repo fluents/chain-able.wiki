@@ -6,8 +6,8 @@
 - [extendAlias](#extendAlias)
 - [extendIncrement](#extendIncrement)
 - [extendWith](#extendWith)
-  - [default true](#default true)
-  - [default false](#default false)
+  - [default true](#default-true)
+  - [default false](#default-false)
 - [related](#-related)
 
 ### overview
