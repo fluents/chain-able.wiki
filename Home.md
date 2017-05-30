@@ -2,11 +2,15 @@
 
 [![NPM version][chain-able-npm-image]][chain-able-npm-url]
 [![docs](https://img.shields.io/badge/📖-docs-blue.svg)](https://github.com/fluents/chain-able/wiki)
+[![Dependencies][david-deps-img]][david-deps-url]
 [![fliphub][gitter-badge]][gitter-url]
 [![BuildStatus](https://travis-ci.org/fluents/awesome-fluents.svg?branch=master)](https://travis-ci.org/fluents/awesome-fluents)
 [![gzip size](http://img.badgesize.io/https://unpkg.com/chain-able@2.0.0-beta.1?compression=gzip)](https://unpkg.com/chain-able@2.0.0-beta.1)
 [![fluent](https://img.shields.io/badge/⛓-fluent-9659F7.svg)](https://github.com/fluents/awesome-fluents)
 
+<!-- https://david-dm.org/fluents/chain-able.svg -->
+[david-deps-img]: https://img.shields.io/badge/0-dependencies-blue.svg
+[david-deps-url]: https://david-dm.org/fluents/chain-able
 [chain-able-npm-image]: https://img.shields.io/npm/v/chain-able.svg
 [chain-able-npm-url]: https://npmjs.org/package/chain-able
 [license-image]: http://img.shields.io/badge/license-MIT-blue.svg?style=flat
