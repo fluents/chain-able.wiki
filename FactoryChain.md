@@ -3,15 +3,15 @@ a shorthand extension method which allows easy decorating & undecorating of a pa
 ## declaration 
 ```ts
 export interface FactoryChainI extends Composable {
-	data(prop?: Primitive): Obj
-	chainUpDowns(methods: string[]): FactoryChainI
-	props(methods: string[]): FactoryChainI
-	prop(name: string, cb?: Fn): FactoryChainI
-	onDone(fn: Fn): FactoryChainI
-	getData(key?: Primitive): Obj | any
-	factory(obj: Obj): FactoryChainI | ChainableI
-	optional(methods: string[]): FactoryChainI
-	required(methods: string[]): FactoryChainI
+  data(prop?: Primitive): Obj
+  chainUpDowns(methods: string[]): FactoryChainI
+  props(methods: string[]): FactoryChainI
+  prop(name: string, cb?: Fn): FactoryChainI
+  onDone(fn: Fn): FactoryChainI
+  getData(key?: Primitive): Obj | any
+  factory(obj: Obj): FactoryChainI | ChainableI
+  optional(methods: string[]): FactoryChainI
+  required(methods: string[]): FactoryChainI
 }
 ```
 
