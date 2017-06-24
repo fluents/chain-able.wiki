@@ -32,35 +32,35 @@ class TraverseChain extends ChainedMapBase {
 
 ```ts
 interface TraverseContext {
-	node: any
-	circular: boolean
-	path: undefined | string[]
-	parent: undefined | any
-	key: undefined | Primitive
-	notRoot: boolean
-	root: boolean
-	isLeaf: boolean
-	notLeaf: boolean
-	level: number
-	update(value: Primitive, stopHere?: boolean): void
-	remove(stopHere?: boolean): void
-	delete(stopHere?: boolean): void
-	before(fn: Fn): void
-	after(fn: Fn): void
-	pre(fn: Fn): void
-	post(fn: Fn): void
+  node: any
+  circular: boolean
+  path: undefined | string[]
+  parent: undefined | any
+  key: undefined | Primitive
+  notRoot: boolean
+  root: boolean
+  isLeaf: boolean
+  notLeaf: boolean
+  level: number
+  update(value: Primitive, stopHere?: boolean): void
+  remove(stopHere?: boolean): void
+  delete(stopHere?: boolean): void
+  before(fn: Fn): void
+  after(fn: Fn): void
+  pre(fn: Fn): void
+  post(fn: Fn): void
 }
 interface Traverse {
-	value: any
-	nodes(): ArrOrObj
-	map(fn: Fn): any
-	forEach(x: Traverse.value, fn: (t: Traverse) => any): void
-	reduce(fn, init): ArrOrObj
-	paths(): ArrOrObj
-	set(path: Primitive, value: any): boolean
-	has(path: Primitive): boolean
-	get(path: Primitive): any
-	clone(): Obj
+  value: any
+  nodes(): ArrOrObj
+  map(fn: Fn): any
+  forEach(x: Traverse.value, fn: (t: Traverse) => any): void
+  reduce(fn, init): ArrOrObj
+  paths(): ArrOrObj
+  set(path: Primitive, value: any): boolean
+  has(path: Primitive): boolean
+  get(path: Primitive): any
+  clone(): Obj
 }
 
 function TraverseCallback(x: Traverse.value) {
