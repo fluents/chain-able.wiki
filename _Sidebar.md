@@ -1,5 +1,5 @@
 - [Home](https://github.com/fluents/chain-able/wiki)
-- [Core](https://github.com/fluents/chain-able/wiki/Core)
+- [Core](https://github.com/fluents/chain-able/wiki)
   - [API](https://github.com/fluents/chain-able/wiki/api)
   - [Chainable](https://github.com/fluents/chain-able/wiki/Chainable)
   - [ChainedMap](https://github.com/fluents/chain-able/wiki/ChainedMap)
