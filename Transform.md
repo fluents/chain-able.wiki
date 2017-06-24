@@ -1,7 +1,6 @@
 # 🤖 `transform` [🎼 ](https://github.com/fluents/chain-able/wiki/compose)
 
 - [definitions](#definitions)
-- [tap](#-tap)
 - [remap](#-remap)
 - [transform](#-transform)
 - [traverse](#-traverse)
@@ -34,9 +33,11 @@ const chain = new Chain()
 ```
 
 ### 🤖 transform
-- [source][transformsrc] [tests][transformtests]
-[transformsrc]: https://github.com/fluents/chain-able/blob/4.0.2/src/compose/Transform.js
-[transformtests]: https://github.com/fluents/chain-able/blob/4.0.2/test/MobX.js
+- [source][transformsrc]
+- [tests][transformtests]
+
+[transformsrc]: https://github.com/fluents/chain-able/tree/master/src/compose/Transform.js
+[transformtests]: https://github.com/fluents/chain-able/tree/master/test/MobX.js
 [MethodChain]: https://github.com/fluents/chain-able/wiki/MethodChain
 
 _works for all other [MethodChain][] extensions as well_
@@ -58,20 +59,14 @@ const {created_at} = chain.entries()
 ```
 
 ### 👣 traverse
-- [source][traversesrc] [tests][traversetests] [dep tests][traversetestsdep]
-[traversesrc]: https://github.com/fluents/chain-able/blob/4.0.2/src/TraverseChain.js
-[traversetests]: https://github.com/fluents/chain-able/blob/4.0.2/test/traverse.js
-[traversetestsdep]: https://github.com/fluents/chain-able/tree/4.0.2/test/traverse
+- [TraverseChain](https://github.com/fluents/chain-able/wiki/TraverseChain)
 
 
 ## 🔗 related
-- [js-traverse][js-traverse] extends this!
 - [map-factory][map-factory]
 - [tappable-webpack][tappable-webpack]
 - [awesome-tap][awesome-tap]
 
-
 [map-factory]: https://github.com/midknight41/map-factory
-[js-traverse]: https://github.com/substack/js-traverse
 [awesome-tap]: https://github.com/sindresorhus/awesome-tap
 [tappable-webpack]: https://github.com/webpack/tapable
