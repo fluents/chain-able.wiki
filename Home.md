@@ -5,7 +5,9 @@
 [![Dependencies][david-deps-img]][david-deps-url]
 [![fliphub][gitter-badge]][gitter-url]
 [![BuildStatus](https://travis-ci.org/fluents/awesome-fluents.svg?branch=master)](https://travis-ci.org/fluents/awesome-fluents)
-[![gzip size](http://img.badgesize.io/https://unpkg.com/chain-able@2.0.0-beta.1?compression=gzip)](https://unpkg.com/chain-able@2.0.0-beta.1)
+[![Coverage Status](https://coveralls.io/repos/github/fluents/chain-able/badge.svg?branch=master)](https://coveralls.io/github/fluents/chain-able?branch=master)
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/b1d92a30c4aa43df9a6233cfadde2307)](https://www.codacy.com/app/aretecode/chain-able?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=fluents/chain-able&amp;utm_campaign=Badge_Grade)
+[![gzip size](http://img.badgesize.io/https://unpkg.com/chain-able@3.0.0/index.amd.js?compression=gzip)](https://unpkg.com/chain-able@3.0.0)
 [![fluent](https://img.shields.io/badge/⛓-fluent-9659F7.svg)](https://github.com/fluents/awesome-fluents)
 
 <!-- https://david-dm.org/fluents/chain-able.svg -->
@@ -54,7 +56,7 @@
 [define]: https://github.com/fluents/chain-able/wiki/define
 [extendGetSet]: https://github.com/fluents/chain-able/wiki/define#extendGetSet
 [defineGetSet]: https://github.com/fluents/chain-able/wiki/define#defineGetSet
-
+[autoIncrement]: https://github.com/fluents/chain-able/wiki/api
 [api]: https://github.com/fluents/chain-able/wiki/api
 
 > interfaces that describe their intentions
@@ -79,16 +81,24 @@ classico.build(1, 'string', {object: true})
 
 ### fluent
 ```js
-class Chain extends Chainable {
+class Fluent extends Chain {
   constructor(parent) {
     super(parent)
     this.extend(['index', 'name', 'object'])
   }
 }
-const chain = new Chainable()
+const chain = new Chain()
   .index(1)
   .name('string')
   .object(true)
+```
+
+
+### 📦 install
+
+```bash
+yarn add chain-able
+npm i chain-able --save
 ```
 
 # 🏰 benefits
@@ -108,19 +118,45 @@ writing an api using chain-able means:
 <!-- - 🙌 agnostic -->
 
 # 🎁 features
-- [▶️◀️ easy deep merging](#-chainable)
+- [api][api]
+  - [iteratable][iteratable]
+  - [expressive](#-expressive)
+  - [seamless native integration][primatives]
+- [transformable][transform]
+  - [debuggable][transform] <!-- needs more explanation -->
+  - [traversable][traversable]
+  - [remappable][remap]
+  - [tap][tap]
+- [observable](#-observable)
+- [easy deep merging](#-chainable)
+- [runtime types & schema][type] <!-- methods... -->
+- [`.method()`][extend]
+  - [alias][alias]
+  - [autoIncrement][autoIncrement]
+  - [getSet][truefalse]
+  - [define][define]
+- [dot-prop][dotprop]
+- [shorthand][shorthand]
+  - [.chainWrap][chainwrap]
+  - [.bindMethods][bindmethods]
+  - [.setIfEmpty][setifempty]
+- [nestable factories][parent]
+- [compose & decorators][compose]
+- ⚡ performant & tiny `~7kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
+
+<!-- - [▶️◀️ easy deep merging](#-chainable)
 - [🌐 api][api]
   - [🍭 iteratable][iteratable]
   - [🗣 expressive](#-expressive)
   - [💆 seamless native integration][primatives]
 - [🤖 transformable][transform]
-  - [🕵 debuggable][transform] <!-- needs more explanation -->
+  - [🕵 debuggable][transform]
   - [👣 traversable][traversable]
   - [🗺 remappable][remap]
   - [👆 tap][tap]
 - [🎼 composable][compose]
   - [👂 observable](#-observable)
-  - [🛂 types & validation][type] <!-- methods... -->
+  - [🛂 types & validation][type]
   - [🔌 extend][extend]
     - [alias][alias]
     - [increment][increment]
@@ -135,10 +171,11 @@ writing an api using chain-able means:
     - [defineGetSet][defineGetSet]
   - [❄️ immutable][immutable]
 - [🏭 nestable factories][parent]
-- ⚡ performant & tiny `~7kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
+- ⚡ performant & tiny `~7kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet] -->
 
 
-### 🔗 links & more
+### 🔗 related
+
 - [😎⛓ awesome fluents](https://github.com/fluents/awesome-fluents)
 - many thanks to [Eli Perelman](https://github.com/eliperelman) for all the chainable goodness
 - thanks to [James Halliday](https://github.com/substack) for the tremendous [traversals](https://github.com/substack/js-traverse)
