@@ -1,21 +1,21 @@
 a shorthand extension method which allows easy decorating & undecorating of a parent for easy chains up & down
 
-## declaration 
+## declaration
 ```ts
-export interface FactoryChainI extends Composable {
+interface FactoryChain extends Composable, ChainedMapBase {
   data(prop?: Primitive): Obj
-  chainUpDowns(methods: string[]): FactoryChainI
-  props(methods: string[]): FactoryChainI
-  prop(name: string, cb?: Fn): FactoryChainI
-  onDone(fn: Fn): FactoryChainI
+  chainUpDowns(methods: string[]): FactoryChain
+  props(methods: string[]): FactoryChain
+  prop(name: string, cb?: Fn): FactoryChain
+  onDone(fn: Fn): FactoryChain
   getData(key?: Primitive): Obj | any
-  factory(obj: Obj): FactoryChainI | ChainableI
-  optional(methods: string[]): FactoryChainI
-  required(methods: string[]): FactoryChainI
+  factory(obj: Obj): FactoryChain | ChainAble
+  optional(methods: string[]): FactoryChain
+  required(methods: string[]): FactoryChain
 }
 ```
 
-## example 
+## example
 
 ```js
 class Decorator extends Chain {
@@ -51,6 +51,6 @@ isTrue(master.get('easy-peasy'))
 isTrue(master.eh.get('advanced') === 'a+')
 ```
 
-## related 
-- [source](https://github.com/fluents/chain-able/blob/4.0.2/src/FactoryChain.js)
-- [test](https://github.com/fluents/chain-able/blob/4.0.2/test/parent.js)
+## related
+- [source](https://github.com/fluents/chain-able/tree/master/src/FactoryChain.js)
+- [test](https://github.com/fluents/chain-able/tree/master/test/parent.js)
