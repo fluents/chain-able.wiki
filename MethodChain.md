@@ -16,6 +16,7 @@
   - [`factory`](#factory)
   - [`returns`](#returns)
   - [`callReturns`](#callReturns)
+  - [`decorate`](#decorate)
 - [related](#-related)
 
 ### declaration
@@ -425,6 +426,8 @@ builds the method, returns parent or argument
 
 used as middleware/plugins/factories for building each method
 
+#### `decorate`
+- see [FactoryChain][FactoryChain]
 
 ### random example
 ```js
@@ -451,6 +454,7 @@ used as middleware/plugins/factories for building each method
 
 [test-advanced]: https://github.com/fluents/chain-able/tree/master/test/advanced.js
 [test-simple]: https://github.com/fluents/chain-able/tree/master/test/simple.js
+[FactoryChain]: https://github.com/fluents/chain-abl/wiki/FactoryChain
 
 - [source](https://github.com/fluents/chain-able/blob/4.0.2/src/ChainedMap.js)
 - [source base](https://github.com/fluents/chain-able/blob/4.0.2/src/ChainedMapBase.js)
