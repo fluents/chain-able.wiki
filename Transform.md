@@ -1,116 +1,76 @@
 # 🤖 `transform` [🎼 ](https://github.com/fluents/chain-able/wiki/compose)
 
+- [definitions](#definitions)
 - [tap](#-tap)
 - [remap](#-remap)
+- [transform](#-transform)
 - [traverse](#-traverse)
 - [related](#-related)
 
-### 👆 tap
+## definitions
 
-tap a value with a function
+```ts
+class TransformChain extends Composable, Chain {
+  // stored in .meta
+  public transform(key: Primitive, value: any): ChainAble
 
-```js
-new Chain()
-  .set('eh', 'eh')
-  .tap('eh', x => x + '!')
-  .get('eh') === 'eh!'
+  // remaps a key from 1 to another
+  public remap(from: string, to: string): ChainAble
+
+  // returns traverser using this.entries()
+  public traverse(useThis?: boolean): TraverseChain
+  // returns traverser using obj
+  public traverse(obj: Traversable): TraverseChain
+}
 ```
-
-this replaced the previous `.concat` and `.append`
-in this simple example, when the existing value for `key` is an _array_ or a _string_, append `val` to it
-
-```js
-const {str, arr} = new Chain()
-  .set('str', 'emptyish')
-  .tap('str', str => str + '+')
-  .set('arr', [1])
-  .tap('arr', arr => arr.concat([2]))
-  .entries()
-
-str == 'emptyish+'
-arr == [1, 2]
-```
-
 
 ### 🗺 remap
 
 ```js
 const chain = new Chain()
-  .remapKeys()
-  .remapKey('dis', 'dat')      // dis -> dat
+  .remap('dis', 'dat')
   .from({dis: 1, other: true})
   .get('dat') === 1
 ```
 
-### 👣 traverse
+### 🤖 transform
+- [source][transformsrc] [tests][transformtests]
+[transformsrc]: https://github.com/fluents/chain-able/blob/4.0.2/src/compose/Transform.js
+[transformtests]: https://github.com/fluents/chain-able/blob/4.0.2/test/MobX.js
+[MethodChain]: https://github.com/fluents/chain-able/wiki/MethodChain
 
-- modified [js-traverse][js-traverse]
+_works for all other [MethodChain][] extensions as well_
 
-<!-- - src
-- test
-- example
-- more (traverse-js)
- -->
+<!-- // or observe the value and remap the key and transform as computed... -->
 
-
-traverse any data type deeply, match values <code>&||</code> keys, optional callback <code>.onMatch</code>
-
-<!-- <details>
-<summary>
-  <span><code>👀  <u>traverse any data type deeply, match values <code>&||</code> keys, optional callback <code>.onMatch</code>  <a href="#">🔗</a></u></code></span>
-</summary> -->
-
-<!-- TODO: gif input -->
-<!-- TODO: image output -->
 
 ```js
-const eh = {
-  notme: 1,
-  nested: {
-    really: {
-      deep: {
-        super: false,
-        canada: true,
-        modules: [{parser: 'moose'}],
-      },
-      matchme: 'minime',
-    },
-  },
-}
+import {format} from 'date-fns/esm'
+import {Chain} from 'chain-able'
 
-const cleaned = new Chain()
-  .merge(eh)
-  .traverse(false)
-  .keys([/super/, /parser/])
-  .vals([/minime/])
-  .call(true)
+const chain = new Chain()
 
-cleaned === {
-  notme: 1,
-  nested: {
-    really: {
-      // stripped matchme: minime
-      deep: {
-        // stripped out super
-        canada: true,
-        modules: [], // stripped out parser
-      },
-    },
-  },
-}
+chain.transform('created_at', date => format(date))
+chain.set('created_at', new Date())
+
+// is formatted human-readable pretty!
+const {created_at} = chain.entries()
 ```
-<!-- </details> -->
+
+### 👣 traverse
+- [source][traversesrc] [tests][traversetests] [dep tests][traversetestsdep]
+[traversesrc]: https://github.com/fluents/chain-able/blob/4.0.2/src/TraverseChain.js
+[traversetests]: https://github.com/fluents/chain-able/blob/4.0.2/test/traverse.js
+[traversetestsdep]: https://github.com/fluents/chain-able/tree/4.0.2/test/traverse
 
 
 ## 🔗 related
-
+- [js-traverse][js-traverse] extends this!
 - [map-factory][map-factory]
-- [js-traverse][js-traverse]
 - [tappable-webpack][tappable-webpack]
 - [awesome-tap][awesome-tap]
 
-[code]: https://github.com/fluents/chain-able/tree/master/src/MergeChain.js
-[tests]: https://github.com/fluents/chain-able/tree/master/test/merge.js
+
 [map-factory]: https://github.com/midknight41/map-factory
 [js-traverse]: https://github.com/substack/js-traverse
 [awesome-tap]: https://github.com/sindresorhus/awesome-tap
