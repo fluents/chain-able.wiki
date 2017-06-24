@@ -9,6 +9,7 @@
 - [MethodChain](https://github.com/fluents/chain-able/wiki/MethodChain)
 - [MergeChain](https://github.com/fluents/chain-able/wiki/MergeChain)
 - [FactoryChain](https://github.com/fluents/chain-able/wiki/FactoryChain)
+- [TraverseChain](https://github.com/fluents/chain-able/wiki/TraverseChain)
 - [Compose](https://github.com/fluents/chain-able/wiki/Compose)
   - [Observe](https://github.com/fluents/chain-able/wiki/Observe)
   - [DotProp](https://github.com/fluents/chain-able/wiki/DotProp)
