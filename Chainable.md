@@ -12,6 +12,31 @@ these core functions call `chain.store`, when updating the `store`, `this` is re
 - otherwise... use `Map`
 
 
+## definition
+
+```ts
+class Chainable {
+	public parent?: Chainable
+  public compose: Composer
+
+	constructor(parent: ParentType)
+
+	public readonly length: number
+	public end(): Chainable | any
+
+  // when string, uses this.has(condition)
+	public when(condition: truthy | string, trueBrancher?: Fn, falseBrancher?: Fn): Chainable
+
+  public clear(): Chainable
+	public delete(key: Primitive): Chainable
+	public has(value: Primitive): boolean
+
+	public [Symbol.iterator](): void
+	public [Symbol.toPrimitive](hint: string): string | number | any
+	public [Symbol.hasInstance]: boolean
+}
+```
+
 # ⛓ Chainable
 
 <!-- ##### `.clear(): Chain` [🔗 docs][clear]
