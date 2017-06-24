@@ -17,6 +17,8 @@ class TraverseChain extends ChainedMapBase {
 
   // functions to call
   public onNonMatch(fn: Fn): TraverseChain
+
+  // defaults to this.remove()
   public onMatch(fn?: Fn): TraverseChain
 
   // keys & values to match
@@ -138,7 +140,10 @@ cleaned === {
 
 ## related
 - [js-traverse][js-traverse] extends this!
-- [source][traversesrc] [tests][traversetests] [dep tests][traversetestsdep]
+- [source][traversesrc] 
+- [tests][traversetests] 
+- [dep tests][traversetestsdep]
+
 [traversesrc]: https://github.com/fluents/chain-able/blob/4.0.2/src/TraverseChain.js
 [traversetests]: https://github.com/fluents/chain-able/blob/4.0.2/test/traverse.js
 [traversetestsdep]: https://github.com/fluents/chain-able/tree/4.0.2/test/traverse
