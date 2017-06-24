@@ -27,11 +27,11 @@
 type Mergeable = Obj | Arr
 
 export interface DopeMergeOptions {
-	arrayMerge?: Fn
-	stringToArray?: boolean = true
-	boolToArray?: boolean = false
-	ignoreTypes?: string[] = ['null', 'undefined', 'NaN']
-	debug?: boolean = undefined
+  arrayMerge?: Fn
+  stringToArray?: boolean = true
+  boolToArray?: boolean = false
+  ignoreTypes?: string[] = ['null', 'undefined', 'NaN']
+  debug?: boolean = undefined
 }
 
 function dopemerge(obj1: Mergeable, obj2: Mergeable, opts?: DopeMergeOptions): Mergeable
