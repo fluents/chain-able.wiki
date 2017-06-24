@@ -27,6 +27,7 @@ class Chainable {
   // when string, uses this.has(condition)
   public when(condition: truthy | string, trueBrancher?: Fn, falseBrancher?: Fn): Chainable
 
+  // clears the store, resets to empty
   public clear(): Chainable
   public delete(key: Primitive): Chainable
   public has(value: Primitive): boolean
@@ -36,8 +37,8 @@ class Chainable {
   public [Symbol.hasInstance]: boolean
 }
 ```
-
-# ⛓ Chainable
+<!--  -->
+<!-- # ⛓ Chainable -->
 
 <!-- ##### `.clear(): Chain` [🔗 docs][clear]
 
@@ -80,7 +81,7 @@ clean:
 *       then to an object using the reduced values -->
 [merge]: https://github.com/fluents/chain-able/wiki/merge
 
-#### Map & Set .store wrappers
+<!-- #### Map & Set .store wrappers
 - clear(): `Chain` _clears the store, resets to empty_
 - values(): `[index: value]` _spreads the entries from ChainedMap.store.values_
 - delete(): `Chain`
@@ -94,7 +95,7 @@ clean:
   ```js
   const prod = process.env.NODE_ENV === 'production'
   chains.when(prod, c => c.set('prod', true), c => c.set('prod', false))
-  ```
+  ``` -->
   <!-- _when the condition is true,_
   _trueBrancher is called,_
   _else, falseBrancher is called_ -->
