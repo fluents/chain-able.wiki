@@ -3,7 +3,7 @@
 > subscribe to changes
 
 ❗ called only on **change**
-  - observers are only called when data they subscribe to changes
+observers are only called when data they subscribe to changes
 
 
 - [api](#-api)
