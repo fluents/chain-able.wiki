@@ -17,13 +17,31 @@
 - append(val): `Chain`
 - merge(`Iteratable`): `Chain` _unlike [ChainedMap][ChainedMap], this does not use MergeChain since only simple iteratables are involved_
 
+## definition
+```ts
+// extends Set
+class ChainedSet extends Chainable {
+	public add(value: any): ChainedSet
+	public prepend(value: any): ChainedSet
+	public merge(arr: MergeableArray): ChainedSet
+	public has(value: any): boolean
+	public values(): any[]
+}
+```
+
 ## 📘 examples
 
 ### 👾 minimal
 
 ```js
 const people = new ChainedSet()
-people.add('sam').add('sue').prepend('first').merge(['merged'])
+
+people
+  .add('sam')
+  .add('sue')
+  .prepend('first')
+  .merge(['merged'])
+
 for (let name of people) // first, sam, sue, merged
 ```
 
