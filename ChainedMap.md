@@ -7,7 +7,7 @@
   - [minimal](#-minimal)
   - [diving deeper](#-diving-deeper)
   - [sugar](#-sugar)
-- [tap][#tap]
+- [tap](#tap)
 - [related](#-related)
 
 ## definition
