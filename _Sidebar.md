@@ -19,8 +19,10 @@
   - [Transform][Transform]
 - [TypeDefs][TypeDefs]
 - [Examples][Examples]
+  - [LocalStorage](https://github.com/fluents/chain-able/wiki/LocalStorage)
   - [Iteratable](https://github.com/fluents/chain-able/wiki/Iteratable)
-  - [Primatives](https://github.com/fluents/chain-able/wiki/Primatives)
+  - [Primitives](https://github.com/fluents/chain-able/wiki/Primitives)
+  - [Comparison](https://github.com/fluents/chain-able/wiki/Comparison)
   - [Snippet][Snippet]
 - [CHANGELOG][CHANGELOG]
 
