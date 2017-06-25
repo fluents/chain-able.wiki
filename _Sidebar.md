@@ -1,26 +1,55 @@
-- [Home](https://github.com/fluents/chain-able/wiki)
-- [Core](https://github.com/fluents/chain-able/wiki)
-  - [API](https://github.com/fluents/chain-able/wiki/api)
-  - [Chainable](https://github.com/fluents/chain-able/wiki/Chainable)
-  - [ChainedMap](https://github.com/fluents/chain-able/wiki/ChainedMap)
-  - [ChainedSet](https://github.com/fluents/chain-able/wiki/ChainedSet)
-  - [.parent](https://github.com/fluents/chain-able/wiki/parent)
-  - [analogy](https://github.com/fluents/chain-able/wiki/analogy)
-- [MethodChain](https://github.com/fluents/chain-able/wiki/MethodChain)
-- [MergeChain](https://github.com/fluents/chain-able/wiki/MergeChain)
-- [FactoryChain](https://github.com/fluents/chain-able/wiki/FactoryChain)
-- [TraverseChain](https://github.com/fluents/chain-able/wiki/TraverseChain)
-- [Compose](https://github.com/fluents/chain-able/wiki/Compose)
-  - [Observe](https://github.com/fluents/chain-able/wiki/Observe)
-  - [DotProp](https://github.com/fluents/chain-able/wiki/DotProp)
-  - [Shorthand](https://github.com/fluents/chain-able/wiki/Shorthand)
-  - [Transform](https://github.com/fluents/chain-able/wiki/Transform)
-- [Examples](https://github.com/fluents/chain-able/wiki/Examples)
+- [Home][wiki]
+- [Core][wiki]
+  - [API][API]
+  - [Chainable][Chainable]
+  - [ChainedMap][ChainedMap]
+  - [ChainedSet][ChainedSet]
+  - [.parent][parent]
+  - [analogy][analogy]
+  - [deps][deps]
+- [MethodChain][MethodChain]
+  - [Schema][Schema]
+- [MergeChain][MergeChain]
+- [FactoryChain][FactoryChain]
+- [TraverseChain][TraverseChain]
+- [Compose][compose]
+  - [Observe][Observe]
+  - [DotProp][DotProp]
+  - [Shorthand][Shorthand]
+  - [Transform][Transform]
+- [TypeDefs][TypeDefs]
+- [Examples][Examples]
   - [Iteratable](https://github.com/fluents/chain-able/wiki/Iteratable)
   - [Primatives](https://github.com/fluents/chain-able/wiki/Primatives)
-  - [Snippet](https://github.com/fluents/chain-able/wiki/Snippet)
-- [CHANGELOG](https://github.com/fluents/chain-able/blob/master/docs/CHANGELOG.md)
+  - [Snippet][Snippet]
+- [CHANGELOG][CHANGELOG]
 
+
+[wiki]: https://github.com/fluents/chain-able/wiki
+[deps]: https://github.com/fluents/chain-able/wiki/deps
+[parent]: https://github.com/fluents/chain-able/wiki/parent
+[analogy]: https://github.com/fluents/chain-able/wiki/analogy
+[Observe]: https://github.com/fluents/chain-able/wiki/Observe
+[DotProp]: https://github.com/fluents/chain-able/wiki/DotProp
+[Schema]: https://github.com/fluents/chain-able/wiki/Schema
+[Transform]: https://github.com/fluents/chain-able/wiki/Transform
+[Shorthand]: https://github.com/fluents/chain-able/wiki/Shorthand
+[API]: https://github.com/fluents/chain-able/wiki/api
+[compose]: https://github.com/fluents/chain-able/wiki/Compose
+[Chainable]: https://github.com/fluents/chain-able/wiki/Chainable
+[ChainedMap]: https://github.com/fluents/chain-able/wiki/ChainedMap
+[ChainedSet]: https://github.com/fluents/chain-able/wiki/ChainedSet
+[FactoryChain]: https://github.com/fluents/chain-able/wiki/FactoryChain
+[MergeChain]: https://github.com/fluents/chain-able/wiki/MergeChain
+[MergeChain]: https://github.com/fluents/chain-able/wiki/MergeChain
+[MethodChain]: https://github.com/fluents/chain-able/wiki/MethodChain
+[TraverseChain]: https://github.com/fluents/chain-able/wiki/TraverseChain
+[CHANGELOG]: https://github.com/fluents/chain-able/blob/master/docs/CHANGELOG.md
+[Snippet]: https://github.com/fluents/chain-able/wiki/Snippet
+[Examples]: https://github.com/fluents/chain-able/wiki/Examples
+[TypeDefs]: https://github.com/fluents/chain-able/tree/master/typings
+[Tests]: https://github.com/fluents/chain-able/tree/master/test
+[Src]: https://github.com/fluents/chain-able/tree/master/src
 
 <!--
 - [Symbols] https://github.com/fluents/chain-able/wiki/Symbols
