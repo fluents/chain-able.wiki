@@ -3,7 +3,7 @@
 ```js
 const Chain = require('chain-able')
 
-class Primative extends Chain {
+class Primitive extends Chain {
   toString() {
     let str = ''
     const obj = this.entries()
@@ -13,7 +13,7 @@ class Primative extends Chain {
   }
 }
 
-const obj = new Primative()
+const obj = new Primitive()
 obj.set('factory', '🏭').set('canada', '🇨🇦')
 
 const str = obj + ''
