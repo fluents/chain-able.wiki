@@ -19,10 +19,10 @@
   - [Shorthand][Shorthand]
   - [Transform][Transform]
 - [Examples][Examples]
-  - [LocalStorage](https://github.com/fluents/chain-able/wiki/LocalStorage)
-  - [Iteratable](https://github.com/fluents/chain-able/wiki/Iteratable)
-  - [Primitives](https://github.com/fluents/chain-able/wiki/Primitives)
-  - [Comparison](https://github.com/fluents/chain-able/wiki/Comparison)
+  - [LocalStorage][ExamplesLocalStorage]
+  - [Iteratable][ExamplesIteratable]
+  - [Primitives][ExamplesPrimitives]
+  - [Comparison][ExamplesComparison]
   - [Snippet][Snippet]
 - [CHANGELOG][CHANGELOG]
 
@@ -43,15 +43,21 @@
 [ChainedSet]: https://github.com/fluents/chain-able/wiki/ChainedSet
 [FactoryChain]: https://github.com/fluents/chain-able/wiki/FactoryChain
 [MergeChain]: https://github.com/fluents/chain-able/wiki/MergeChain
-[MergeChain]: https://github.com/fluents/chain-able/wiki/MergeChain
 [MethodChain]: https://github.com/fluents/chain-able/wiki/MethodChain
 [TraverseChain]: https://github.com/fluents/chain-able/wiki/TraverseChain
 [CHANGELOG]: https://github.com/fluents/chain-able/blob/master/docs/CHANGELOG.md
 [Snippet]: https://github.com/fluents/chain-able/wiki/Snippet
 [Examples]: https://github.com/fluents/chain-able/wiki/Examples
+[ExamplesPrimitives]: https://github.com/fluents/chain-able/wiki/Primitives
+[ExamplesLocalStorage]: https://github.com/fluents/chain-able/wiki/LocalStorage
+[ExamplesExpressive]: https://github.com/fluents/chain-able/wiki/LocalStorage
+[ExamplesComparison]: https://github.com/fluents/chain-able/wiki/Comparison
+[ExamplesIteratable]: https://github.com/fluents/chain-able/wiki/Iteratable
 [TypeDefs]: https://github.com/fluents/chain-able/tree/master/typings
 [Tests]: https://github.com/fluents/chain-able/tree/master/test
 [Src]: https://github.com/fluents/chain-able/tree/master/src
+[map]: https://ponyfoo.com/articles/es6-maps-in-depth
+[set]: https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Set
 
 <!--
 - [Symbols] https://github.com/fluents/chain-able/wiki/Symbols
