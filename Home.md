@@ -51,6 +51,7 @@
 [Src]: https://github.com/fluents/chain-able/tree/master/src
 [map]: https://ponyfoo.com/articles/es6-maps-in-depth
 [set]: https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Set
+[cov]: https://coveralls.io/github/fluents/chain-able?branch=master
 
 > interfaces that describe their intentions
 
@@ -73,10 +74,10 @@ writing an api using chain-able means:
 
 # 🎁 features
 
-- expressive, clearly communicative code
-- runtime type validation
-- 🔬 230+ tests with 96%+ code coverage
-- ⚡ performant & tiny `~7kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
+- [expressive, clearly communicative code][wiki]
+- [runtime type validation][Schema]
+- [🔬 230+ tests][Tests] with [96%+ code coverage][cov]
+- ⚡ [performant & tiny][Src] `~7kb` _(gzip)_ [_300 byte_ minimal version available as snippet][snippet]
 
 <details><summary><em><b>more...</b></em></summary>
 
