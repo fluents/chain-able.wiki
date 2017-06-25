@@ -119,36 +119,36 @@ result:
 
 ```ts
 export const is = {
-	isArray,
-	notEmptyArray,
-	isString,
-	isNumber,
-	isFunction,
-	isObj,
-	isObjWithKeys,
-	isEnumerable,
-	isError,
-	isMap,
-	isSet,
-	isIterator,
-	isDate,
-	isRegExp,
-	isPureObj,
-	isSymbol,
-	isReal,
-	isBoolean,
+  isArray,
+  isString,
+  isNumber,
+  isFunction,
+  isObj,
+  isObjWithKeys,
+  isEnumerable,
+  isError,
+  isMap,
+  isSet,
+  isIterator,
+  isDate,
+  isRegExp,
+  isPureObj,
+  isSymbol,
+  isReal,
+  isBoolean,
   isNull,
-	isUndefined,
+  isUndefined,
+  isTrue,
   toS,
 
   // only available as `chain-able/deps/is/*` without the `is`
-  // @example `chain-able/deps/is/stringOrNumber`, `chain-able/deps/is/true`
-	isStringOrNumber,
-	isNullOrUndef,
-	isTrue,
-	isFalse,
-	isDot,
-	isMapish,
+  // @example `chain-able/deps/is/stringOrNumber`, `chain-able/deps/is/dot`
+  isNotEmptyArray,
+  isStringOrNumber,
+  isNullOrUndef,
+  isFalse,
+  isDot,
+  isMapish,
 }
 ```
 
@@ -160,6 +160,7 @@ export const is = {
 - [is tests](https://github.com/fluents/chain-able/blob/master/test/is)
 - [schema source](https://github.com/fluents/chain-able/tree/master/src/deps/validators)
 - [schema tests](https://github.com/fluents/chain-able/blob/master/test/schema.js)
+- [TypeDefs][TypeDefs]
 
 [wiki]: https://github.com/fluents/chain-able/wiki
 [deps]: https://github.com/fluents/chain-able/wiki/deps
@@ -167,6 +168,7 @@ export const is = {
 [analogy]: https://github.com/fluents/chain-able/wiki/analogy
 [Observe]: https://github.com/fluents/chain-able/wiki/Observe
 [DotProp]: https://github.com/fluents/chain-able/wiki/DotProp
+[Schema]: https://github.com/fluents/chain-able/wiki/Schema
 [Transform]: https://github.com/fluents/chain-able/wiki/Transform
 [Shorthand]: https://github.com/fluents/chain-able/wiki/Shorthand
 [API]: https://github.com/fluents/chain-able/wiki/api
@@ -176,12 +178,19 @@ export const is = {
 [ChainedSet]: https://github.com/fluents/chain-able/wiki/ChainedSet
 [FactoryChain]: https://github.com/fluents/chain-able/wiki/FactoryChain
 [MergeChain]: https://github.com/fluents/chain-able/wiki/MergeChain
-[MergeChain]: https://github.com/fluents/chain-able/wiki/MergeChain
 [MethodChain]: https://github.com/fluents/chain-able/wiki/MethodChain
 [TraverseChain]: https://github.com/fluents/chain-able/wiki/TraverseChain
 [CHANGELOG]: https://github.com/fluents/chain-able/blob/master/docs/CHANGELOG.md
 [Snippet]: https://github.com/fluents/chain-able/wiki/Snippet
 [Examples]: https://github.com/fluents/chain-able/wiki/Examples
+[ExamplesPrimitives]: https://github.com/fluents/chain-able/wiki/Primitives
+[ExamplesLocalStorage]: https://github.com/fluents/chain-able/wiki/LocalStorage
+[ExamplesExpressive]: https://github.com/fluents/chain-able/wiki/LocalStorage
+[ExamplesComparison]: https://github.com/fluents/chain-able/wiki/Comparison
+[ExamplesIteratable]: https://github.com/fluents/chain-able/wiki/Iteratable
 [TypeDefs]: https://github.com/fluents/chain-able/tree/master/typings
 [Tests]: https://github.com/fluents/chain-able/tree/master/test
 [Src]: https://github.com/fluents/chain-able/tree/master/src
+[map]: https://ponyfoo.com/articles/es6-maps-in-depth
+[set]: https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Set
+[cov]: https://coveralls.io/github/fluents/chain-able?branch=master
