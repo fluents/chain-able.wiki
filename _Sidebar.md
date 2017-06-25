@@ -6,9 +6,10 @@
   - [ChainedSet][ChainedSet]
   - [.parent][parent]
   - [analogy][analogy]
-  - [deps][deps]
+  - [deps/utils][deps]
 - [MethodChain][MethodChain]
   - [Schema][Schema]
+  - [TypeDefs][TypeDefs]
 - [MergeChain][MergeChain]
 - [FactoryChain][FactoryChain]
 - [TraverseChain][TraverseChain]
@@ -17,7 +18,6 @@
   - [DotProp][DotProp]
   - [Shorthand][Shorthand]
   - [Transform][Transform]
-- [TypeDefs][TypeDefs]
 - [Examples][Examples]
   - [LocalStorage](https://github.com/fluents/chain-able/wiki/LocalStorage)
   - [Iteratable](https://github.com/fluents/chain-able/wiki/Iteratable)
