@@ -2,6 +2,28 @@
 
 ![time](https://pics.me.me/you-dinosaurs-have-probably-never-seen-webpack-this-makes-me-21548139.png)
 
+### problem
+- we want to write code in the latest greatest, but not everyone can haz it
+- we want all the latest greatest, and for it to work with all the old things
+- it has to be performant & lean, yet easy to debug
+
+### solution
+- try and make everyone happy especially ourselves, use all the tools!
+- use [D8][] (debug shell for [V8][]) with [irhydra][] with locally built [irhydra][] using [dart][] -> [awesome-deopt][] to **easily** find your deopts & quickly optimizable functions, don't be fooled by js
+- make a bunch of small side-effect-free functions that can be easily scoped when you do your build
+- be safe with export naming & sugar syntax for import/export, test your dist files
+- add a lot of debugging functionality wrapped in conditionals that will be dropped out when you build, but kept for development versions
+- export for lots of formats, the more the merrier, make the api painless for people to use
+
+[dart]: https://www.dartlang.org/
+[awesome-deopt]: https://github.com/aretecode/awesome-deopt
+[chromium]: https://www.chromium.org/developers/how-tos/run-chromium-with-flags
+[D8]: https://github.com/v8/v8/wiki/Using-D8
+[V8]: https://github.com/v8/v8
+[irhydra]: https://github.com/mraleph/irhydra
+
+## steps
+
 0. ✅ `src` code is [es6 supported by LTS node & last many versions of chrome][node.green]
 1. run the [Makefile][] with shorthand combinations for what needs to be run (e.g., `make`, or `make copy test cov prepublish`)
 2. copy with [flow-remove-types][] (_types are no longer in the src but the copying for easy importing is still helpful_)
@@ -42,17 +64,18 @@
 6. experiment with other bundling setups
   - [fuse-box][] has a much easier build process, reports gzip, much faster, can compile with buble, typescript, or babel without any extra plugins, but the size is just a _little_ bigger than [rollup][] so I can't use it for `main` export yet - but likely soon
   - at one point, creating a [rollup][] bundle of es6 code, transpiling that with [typescript][] (_so helpers are not duplicated, though with the latest version they have a helper for that_), then re-bundling & uglifying gave a little better size than [buble][], but it didn't stay that way for long :-/
-  - using [webpack][], even with the new [webpack 3 scope hoisting][https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b] was many many times bigger than everything else so it was just not an option, more for applications than libraries
+  - using [webpack][], even with the new [webpack 3 scope hoisting][https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b] was many many times bigger than everything else so it was just not an option, more for applications than libraries (using webpack is much better with [webpack-chain][])
   - [gulp][] probably would work, but would need 100 plugins
   - [browserify][], although the slowest, was the easiest to just with 1 line cli cmd, and is the most stable by far, so when I just wanted to zip an html + css + js file, it just worked no trouble no config, kudos there, but not really for optimizing size
   - [brunch][] is definitely not focused on this job, but similar to [yeoman][] in the way that it can get you started with a skeleton, probably worth putting a getting started repo on it for chainable
   - [grunt][] using grunt nowadays, is like using underscore, jquery, and coffeescript all together nowadays - not for a good reason (which there are), but just because the code wasn't maintained
   - [pin.gy][] nice looking cli, but that's about the same as [browserify][] without being an OG
-  - [broccoli][] it says node 0.10.x as `node --version` for "latest"
+  - [broccoli.js][] it says node 0.10.x as `node --version` for "latest"
+
 
 
 #### related
-- [cli][https://github.com/fluents/chain-able/tree/master/build]
+- [cli](https://github.com/fluents/chain-able/tree/master/build)
 - [rollup][rollup]
 - [Makefile][Makefile]
 - [buble][buble]
@@ -117,8 +140,55 @@ since this is a string replacement, it does not mean that a `process` polyfill i
 
 the origin of `define` is [C define](https://www.techonthenet.com/c_language/constants/create_define.php)
 
-to see more on deadcode elimination see the article [tree-shaking-versus-dead-code-elimination](https://medium.com/@Rich_Harris/tree-shaking-versus-dead-code-elimination-d3765df85c80)
+to see more on deadcode elimination
+- [tree-shaking-versus-dead-code-elimination](https://medium.com/@Rich_Harris/tree-shaking-versus-dead-code-elimination-d3765df85c80)
+- [angular rollup](http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/)
+- [angular webpack](https://offering.solutions/blog/articles/2017/02/08/angular-2-ahead-of-time-aot-compilation-lazy-loading-treeshaking-webpack/)
+- angular fuse? probably next
 
+# types & docs
+- [doxdox][] creates some documentation from [jsdocs][]
+- typescript/flow types can generated here too from [jsdocs][], or from the js
+  - [typescript-jsdoc][]
+  - [typescript-2-jsdoc][]
+  - [flow-jsdoc][]
+  - [react-docs][]
+
+# export transpiling
+
+> be careful - module.exports & exports.name work perfectly well, test your dist files
+
+- https://github.com/infernojs/inferno/issues/928
+- https://github.com/infernojs/inferno/issues/903
+- https://github.com/infernojs/inferno/issues/686
+- https://github.com/DefinitelyTyped/DefinitelyTyped/issues/8005
+- https://github.com/Microsoft/TypeScript/issues/5565#issuecomment-155171298
+
+
+# next
+
+[closure][] & [traceur][] I haven't tried with chainable yet so
+
+<!-- https://www.reddit.com/r/javascript/comments/46sbd2/is_amd_requirejs_dying/?st=j1fhzu9p&sh=3e6c2df3
+no more umd
+https://jasonformat.com/umd-is-dead-long-live-umd/
+https://twitter.com/_developit/status/844260377546440705 ***
+https://nolanlawson.com/2016/08/15/the-cost-of-small-modules/
+http://davidbcalhoun.com/2014/what-is-amd-commonjs-and-umd/
+because any user of your lib when they use their builder
+- they will be able to use your `module.exports`,
+- if they need it on global, they can use `ProvidePlugin`, or the like in fusebox or rollup
+- it does more harm than good, because then rollup & web pack will not be able to properly fully shake your lib -->
+
+[closure]: http://closure-compiler.appspot.com/home
+[traceur]: https://github.com/google/traceur-compiler
+[webpack-chain]: https://github.com/mozilla-rpweb/webpack-chain
+[typescript-jsdoc]: https://www.npmjs.com/package/tsd-jsdoc
+[typescript-2-jsdoc]: http://ts2jsdoc.js.org/
+[flow-jsdoc]: https://github.com/Kegsay/flow-jsdoc
+[react-docs]: https://github.com/kadirahq/babel-plugin-react-docgen
+[jsdocs]: http://usejsdoc.org/
+[doxdox]: doxdox.org
 [badgesize]: https://github.com/ngryman/badge-size
 [coveralls]: https://coveralls.io/github/fluents/chain-able
 [prettier]: https://github.com/prettier/prettier
