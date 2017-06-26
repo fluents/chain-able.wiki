@@ -64,7 +64,7 @@
 6. experiment with other bundling setups
   - [fuse-box][] has a much easier build process, reports gzip, much faster, can compile with buble, typescript, or babel without any extra plugins, but the size is just a _little_ bigger than [rollup][] so I can't use it for `main` export yet - but likely soon
   - at one point, creating a [rollup][] bundle of es6 code, transpiling that with [typescript][] (_so helpers are not duplicated, though with the latest version they have a helper for that_), then re-bundling & uglifying gave a little better size than [buble][], but it didn't stay that way for long :-/
-  - using [webpack][], even with the new [webpack 3 scope hoisting][https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b] was many many times bigger than everything else so it was just not an option, more for applications than libraries (using webpack is much better with [webpack-chain][])
+  - using [webpack][], even with the new [webpack 3 scope hoisting][] was many many times bigger than everything else so it was just not an option, more for applications than libraries (using webpack is much better with [webpack-chain][])
   - [gulp][] probably would work, but would need 100 plugins
   - [browserify][], although the slowest, was the easiest to just with 1 line cli cmd, and is the most stable by far, so when I just wanted to zip an html + css + js file, it just worked no trouble no config, kudos there, but not really for optimizing size
   - [brunch][] is definitely not focused on this job, but similar to [yeoman][] in the way that it can get you started with a skeleton, probably worth putting a getting started repo on it for chainable
@@ -180,6 +180,7 @@ because any user of your lib when they use their builder
 - if they need it on global, they can use `ProvidePlugin`, or the like in fusebox or rollup
 - it does more harm than good, because then rollup & web pack will not be able to properly fully shake your lib -->
 
+[webpack 3 scope hoisting]: https://medium.com/webpack/webpack-3-official-release-15fd2dd8f07b
 [closure]: http://closure-compiler.appspot.com/home
 [traceur]: https://github.com/google/traceur-compiler
 [webpack-chain]: https://github.com/mozilla-rpweb/webpack-chain
