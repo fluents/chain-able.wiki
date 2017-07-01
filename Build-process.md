@@ -199,6 +199,7 @@ to see more on deadcode elimination
 
 > be careful - module.exports & exports.name work perfectly well, test your dist files
 
+- [dist file testing in chain-able](https://github.com/fluents/chain-able/blob/master/test/built.js)
 - https://github.com/infernojs/inferno/issues/928
 - https://github.com/infernojs/inferno/issues/903
 - https://github.com/infernojs/inferno/issues/686
