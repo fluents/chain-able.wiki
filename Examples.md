@@ -48,3 +48,4 @@
 [fuse-box]: https://github.com/fuse-box/fuse-box
 [buble]: buble.surge.sh
 [typescript]: http://www.typescriptlang.org/play/
+[webpack-split-plugin]: https://github.com/aretecode/webpack-plugin-split
